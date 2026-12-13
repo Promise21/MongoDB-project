@@ -1,0 +1,27 @@
+{
+  "name": "project",
+  "version": "1.0.0",
+  "description": "a tutorial on intro to backend",
+  "homepage": "https://github.com/Promise21/project#readme",
+  "bugs": {
+    "url": "https://github.com/Promise21/project/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Promise21/project.git"
+  },
+  "license": "ISC",
+  "author": "promzy",
+  "type": "module",
+  "main": "backend/src/index.js",
+  "scripts": {
+    "start": "node backend/src/index.js",
+    "dev": "nodemon backend/src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.4",
+    "nodemon": "^3.1.11"
+  }
+}
